@@ -196,6 +196,7 @@ python3 -m http.server 4173
 - **开发者**: TanHuoo.com
 - **GitHub**: [@TanHuoo](https://github.com/TanHuoo)
 - **项目地址**: https://github.com/TanHuoo/smile-day
+- **支持邮箱** [cvinner@qq.com](mailto:cvinner@qq.com)
 - **问题反馈**: [Issues](https://github.com/TanHuoo/smile-day/issues)
 
 ---
